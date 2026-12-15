@@ -693,7 +693,7 @@ static const uint16_t _asciimap[] PROGMEM =
 #elif defined(LAYOUT_PORTUGUESE)
     #include "ImprovedKeylayoutsPT.h"
 #elif defined(LAYOUT_PORTUGUESE_BRAZILIAN)
-    #error Keyboard layout not yet supported. Feel free to open a PR to add a new layout.
+    #include "ImprovedKeylayoutsPT_BR.h"
 #elif defined(LAYOUT_SPANISH)
 	 #include "ImprovedKeylayoutsES.h"
 #elif defined(LAYOUT_SPANISH_LATIN_AMERICA)
